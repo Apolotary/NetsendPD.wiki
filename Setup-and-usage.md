@@ -32,5 +32,9 @@ To route audio from elsewhere on **Mac OSX** you need:
 4. Run the application, script and patch. Route everything from **[adc~]** object in patch to streaming outputs
 5. Play something on your Mac, you should now hear the sound coming from iOS devices instead of speakers.
 
-More useful blog posts on audio routing: [Live-stream system audio from OSX Mountain Lion with Icecast2 and Darkice](http://dzello.com/blog/2012/11/21/live-stream-audio-from-osx-mountain-lion-with-icecast-and-darkice/), [Use Soundflower to Route Mac System Audio into Pure Data](http://blog.andrewstella.com/2012/09/use-soundflower-to-route-mac-system.html)
+More useful blog posts on audio routing: 
+
+[Live-stream system audio from OSX Mountain Lion with Icecast2 and Darkice](http://dzello.com/blog/2012/11/21/live-stream-audio-from-osx-mountain-lion-with-icecast-and-darkice/)
+
+[Use Soundflower to Route Mac System Audio into Pure Data](http://blog.andrewstella.com/2012/09/use-soundflower-to-route-mac-system.html)
 
