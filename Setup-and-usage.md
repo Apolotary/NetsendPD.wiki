@@ -1,9 +1,3 @@
-# Setup and usage
-
-If something doesn't work, please create an issue [here](https://github.com/Apolotary/NetsendPD/issues)
-
----
-
 ### Setup
 
 1. Download or clone this repository to your local folder. Open up and try to build an iOS project.
