@@ -16,21 +16,12 @@ In a nutshell, this project allows you to stream any multi (2 and more) channel 
 
 ---
 
-## Use case examples
+## Architecture
 
-Why would you need to stream audio to so many devices? Just a few examples:
+The system is made of 3 main parts:
 
-* Your friends came over and you decide to watch a movie. It has some fancy 5.1 channel sound, and while you don't have this system at home, luckily you and your friends have the exact amount of tablets or phones. 
+* **iOS client**. Application that receives and outputs audio. It advertises the client via Bonjour protocol, and can send connect/disconnect messages to server.
 
-* You're at the party or at some small music event. On your mac/PC there's a set of virtual musical instruments, to which you want to give a simultaneous access to other musicians. Ideally, they should be able to control instruments from their phones while receiving sound output for monitoring in real time.
+* **Bonjour server**. This is a simple python script that works with pybonjour and monitors local network for new iOS clients. It communicates with Pd patch via OSC protocol, and connects/disconnects available clients when needed.
 
-
-
-
-
-
-
-
-
-
-
+* **Pd patch**. This patch streams sound input either from Pd objects, audio files, or external input routed via jack or [Soundflower](http://cycling74.com/products/soundflower/).
