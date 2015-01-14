@@ -20,6 +20,8 @@ In a nutshell, this project allows you to stream any multi (2 and more) channel 
 
 ## Architecture
 
+![NetsendPD overview](http://i.imgur.com/jrxRfkm.png)
+
 The system is made of 3 main parts:
 
 * **iOS client**. Application that receives and outputs audio. It advertises the client via Bonjour protocol, and can send connect/disconnect messages to server.
