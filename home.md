@@ -16,6 +16,8 @@ In a nutshell, this project allows you to stream any multi (2 and more) channel 
 
 * **Mac or PC** server connected to a wireless spot via **LAN cable** and, ideally, the Wi-Fi spot should work in **5Ghz frequency.**
 
+* (Optional) **Estimote (or any other) iBeacons** for indoor positioning 
+
 ---
 
 ## Architecture
