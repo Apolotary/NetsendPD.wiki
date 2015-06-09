@@ -1,8 +1,10 @@
 # NetsendPD
 
-A multi-channel audio streaming proof of concept for Pd+iOS architecture. 
+A multi-channel audio streaming proof of concept for portable scenarios. 
 
-In a nutshell, this project allows you to stream any multi (2 and more) channel audio from your mac/PC server in realtime to your mobile iOS clients. At the same time, clients are able to communicate with server via OSC protocol.
+This project allows you to stream any multi (2 and more) channel audio from your Mac/PC server in realtime to your mobile iOS clients. At the same time, clients are able to communicate with server via OSC protocol.
+
+Additionally, you can use iBeacons to mark arbitrary anticipated locations of loudspakers.
 
 ---
 
